@@ -1,19 +1,19 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "notes": "Nueva versión de ABOR",
-  "pub_date": "2026-12-15T23:21:46Z",
+  "pub_date": "2026-12-15T23:48:53Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQWRndXFpbm04dGxMcjF3NHN4b3dlYjIrYzN2MVQzL1R0OTFxRWpPUUxoYTkwTEVkc0NyNXFFYlJFeGJoYmRCZW15d08rbEJaVkl2TDVnU0R0NTQvNGpWVUNuSk1wREFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc1NDE4CWZpbGU6QUJPUl8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKVTIvS1JvdnBKWTA2M1ovQktQVlVyT3RYMFllSVVyM2RCTHQvZFo5SWIrdVBBZi9OQXpPejJiYVcrMzdvSkhNb3hyMGVwdDBIdjhJTW5sNVpCRjlPQ3c9PQo=",
-      "url": "https://farjor.github.io/abor-actualizaciones/descargas/ABOR_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQWRndXFpbm04dHF4allySjdGK3lOVk56VUNNNFlyT0x4SlBqWDVDTWRmdm05Y09aeWpIL0xJTkJnOTJRSW9FNGhJZHNOUTlzSE1NblB3dVNNMjBFbkR5aFlocy9uT3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc4NTE2CWZpbGU6QUJPUl8xLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAKcWNIcHJocENTVWkrUWJGNWhFVStiMGxYelRFWmEzRktWMHBsMEpaUkhlOHdoeWtIN09RQ2RwWlJlenBISmNGTWxlZTFhblhMTENVaDZzMm5PYkdXQnc9PQo=",
+      "url": "https://farjor.github.io/abor-actualizaciones/descargas/ABOR_1.1.0_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQWRndXFpbm04dHQwV3VQaFlhNStSekFxcStnRDFVeXJoaXJ2WXFVbFRQc1hGUU05anMxUE81blF1RmJyN1Jic1MxcTNTY0c3cnpqT3czN1FyODQ4L0RNRHFDdmVOT3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc2ODg1CWZpbGU6QUJPUi5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKSTJNVXNSYmJCODNCaGFlRFlPVFRYTWVOS0hvWUNjeEljT1k5d3JiSHNpakRtK1BkQ0xSa3FIMzJHT1dmWS9xbERNbjhDZHYwZ09OeHBGTWcveUI3RHc9PQo=",
-      "url": "https://farjor.github.io/abor-actualizaciones/descargas/ABOR_1.0.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQWRndXFpbm04dGlsbm1xU0hSaS9meE1zeTU0ZklBTTJIenhIRXlod3kreXBOWXVXY0JEYWVWejEwaVp6NkpSSGovZ1pzdUxFZnlKZnlMU1ZXL01sZ0JkQUtEMGdYcVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc4MzU4CWZpbGU6QUJPUi5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKQTVHTXZtRXpGLzY1cWVyU1RPRXIzYmdKa3JnbWloa2JxS3dFZzhOOG11K0lKdkxVRDE3TXVhUEh4RWdBMURtNU9iT1hqb2xkUEdzN0c5STJMQXhOQnc9PQo=",
+      "url": "https://farjor.github.io/abor-actualizaciones/descargas/ABOR_1.1.0_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQWRndXFpbm04dHQwV3VQaFlhNStSekFxcStnRDFVeXJoaXJ2WXFVbFRQc1hGUU05anMxUE81blF1RmJyN1Jic1MxcTNTY0c3cnpqT3czN1FyODQ4L0RNRHFDdmVOT3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc2ODg1CWZpbGU6QUJPUi5hcHAudGFyLmd6CXZlcnNpb246MS4wLjAKSTJNVXNSYmJCODNCaGFlRFlPVFRYTWVOS0hvWUNjeEljT1k5d3JiSHNpakRtK1BkQ0xSa3FIMzJHT1dmWS9xbERNbjhDZHYwZ09OeHBGTWcveUI3RHc9PQo=",
-      "url": "https://farjor.github.io/abor-actualizaciones/descargas/ABOR_1.0.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQWRndXFpbm04dGlsbm1xU0hSaS9meE1zeTU0ZklBTTJIenhIRXlod3kreXBOWXVXY0JEYWVWejEwaVp6NkpSSGovZ1pzdUxFZnlKZnlMU1ZXL01sZ0JkQUtEMGdYcVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc4MzU4CWZpbGU6QUJPUi5hcHAudGFyLmd6CXZlcnNpb246MS4xLjAKQTVHTXZtRXpGLzY1cWVyU1RPRXIzYmdKa3JnbWloa2JxS3dFZzhOOG11K0lKdkxVRDE3TXVhUEh4RWdBMURtNU9iT1hqb2xkUEdzN0c5STJMQXhOQnc9PQo=",
+      "url": "https://farjor.github.io/abor-actualizaciones/descargas/ABOR_1.1.0_universal.app.tar.gz"
     }
   }
 }
